@@ -47,6 +47,7 @@ public class StudentInfor {
             academics = "Second Class Lower";
         } else {
             academics = "Pass";
+
         }
     }
 }
